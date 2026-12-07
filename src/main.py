@@ -79,9 +79,9 @@ while True:
         print("No person detected.")
 
     if pose_result.pose_landmarks:
-        height, width, _ = frame.shape
+       height, width, _ = frame.shape
 
-        for pose in pose_result.pose_landmarks:
+    for pose in pose_result.pose_landmarks:
             smoothed = smooth_landmarks(pose, previous_landmarks)
 
             previous_landmarks = smoothed
@@ -102,13 +102,13 @@ while True:
                 
             cv2.putText(
             frame,
-            f"Shoulder Difference: {shoulder_difference:.4f}",
+            f"Shoulder Difference: {normalized_shoulder_difference:.4f}",
             (20, 40),
             cv2.FONT_HERSHEY_SIMPLEX,
             0.7,
             (255, 255, 255),
             2
-        )
+        ) 
             left_hip = smoothed[LEFT_HIP]
             right_hip = smoothed[RIGHT_HIP]
 
