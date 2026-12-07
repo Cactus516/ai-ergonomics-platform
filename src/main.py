@@ -82,48 +82,48 @@ while True:
        height, width, _ = frame.shape
 
     for pose in pose_result.pose_landmarks:
-            smoothed = smooth_landmarks(pose, previous_landmarks)
+        smoothed = smooth_landmarks(pose, previous_landmarks)
 
-            previous_landmarks = smoothed
-            nose = smoothed[NOSE]
-            left_ear = smoothed[LEFT_EAR]
-            right_ear = smoothed[RIGHT_EAR]
-            left_shoulder = smoothed[LEFT_SHOULDER]
-            right_shoulder = smoothed[RIGHT_SHOULDER]
+        previous_landmarks = smoothed
+        nose = smoothed[NOSE]
+        left_ear = smoothed[LEFT_EAR]
+        right_ear = smoothed[RIGHT_EAR]
+        left_shoulder = smoothed[LEFT_SHOULDER]
+        right_shoulder = smoothed[RIGHT_SHOULDER]
 
-            shoulder_difference = abs(left_shoulder[1] - right_shoulder[1])
+        shoulder_difference = abs(left_shoulder[1] - right_shoulder[1])
 
-            shoulder_width = abs(left_shoulder[0] - right_shoulder[0])
+        shoulder_width = abs(left_shoulder[0] - right_shoulder[0])
 
-            if shoulder_width > 0.001:
-                normalized_shoulder_difference = shoulder_difference / shoulder_width
-            else:
-                normalized_shoulder_difference = 0
-                
-            cv2.putText(
-            frame,
-            f"Shoulder Difference: {normalized_shoulder_difference:.4f}",
-            (20, 40),
-            cv2.FONT_HERSHEY_SIMPLEX,
-            0.7,
-            (255, 255, 255),
-            2
-        ) 
-            left_hip = smoothed[LEFT_HIP]
-            right_hip = smoothed[RIGHT_HIP]
+        if shoulder_width > 0.001:
+            normalized_shoulder_difference = shoulder_difference / shoulder_width
+        else:
+            normalized_shoulder_difference = 0
+            
+        cv2.putText(
+        frame,
+        f"Shoulder Difference: {normalized_shoulder_difference:.4f}",
+        (20, 40),
+        cv2.FONT_HERSHEY_SIMPLEX,
+        0.7,
+        (255, 255, 255),
+        2
+    ) 
+        left_hip = smoothed[LEFT_HIP]
+        right_hip = smoothed[RIGHT_HIP]
 
-            important_landmarks = [
-                left_shoulder,
-                right_shoulder,
-                left_hip,
-                right_hip
-            ]
+        important_landmarks = [
+            left_shoulder,
+            right_shoulder,
+            left_hip,
+            right_hip
+        ]
 
-            for x, y in important_landmarks:
-                pixel_x = int(x * width)
-                pixel_y = int(y * height)
+        for x, y in important_landmarks:
+            pixel_x = int(x * width)
+            pixel_y = int(y * height)
 
-                cv2.circle(frame, (pixel_x, pixel_y), 8, (0, 0, 255), -1)
+            cv2.circle(frame, (pixel_x, pixel_y), 8, (0, 0, 255), -1)
 
         for connection in POSE_CONNECTIONS:
             start_idx = connection.start
