@@ -92,6 +92,8 @@ while True:
             right_shoulder = smoothed[RIGHT_SHOULDER]
 
             shoulder_difference = abs(left_shoulder[1] - right_shoulder[1])
+
+
             cv2.putText(
             frame,
             f"Shoulder Difference: {shoulder_difference:.4f}",
