@@ -93,7 +93,9 @@ while True:
 
             shoulder_difference = abs(left_shoulder[1] - right_shoulder[1])
 
+            shoulder_width = abs(left_shoulder[0] - right_shoulder[0])
 
+            normalized_shoulder_difference = shoulder_difference / shoulder_width
             cv2.putText(
             frame,
             f"Shoulder Difference: {shoulder_difference:.4f}",
