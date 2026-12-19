@@ -126,7 +126,17 @@ while True:
     )
         left_hip = smoothed[LEFT_HIP]
         right_hip = smoothed[RIGHT_HIP]
-        
+
+        shoulder_center_x = (left_shoulder[0] + right_shoulder[0]) / 2
+
+        hip_center_x = (left_hip[0] + right_hip[0]) / 2
+
+        torso_difference = abs(shoulder_center_x - hip_center_x)
+
+        if shoulder_width > 0.001:
+            normalized_torso_difference = torso_difference / shoulder_width
+        else:
+            normalized_torso_difference = 0
 
         important_landmarks = [
             left_shoulder,
