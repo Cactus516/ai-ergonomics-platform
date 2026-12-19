@@ -124,7 +124,15 @@ while True:
         (255, 255, 255),
         2
     )
-    
+        cv2.putText(
+        frame,
+        f"Torso Alignment: {normalized_torso_difference:.4f}",
+        (20, 110),
+        cv2.FONT_HERSHEY_SIMPLEX,
+        0.7,
+        (255, 255, 255),
+        2
+    )
         left_hip = smoothed[LEFT_HIP]
         right_hip = smoothed[RIGHT_HIP]
 
