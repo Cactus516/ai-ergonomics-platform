@@ -127,7 +127,34 @@ while True:
             left_hip,
             right_hip
         ]
-        
+
+        cv2.putText(
+            frame,
+            f"Shoulder Difference: {normalized_shoulder_difference:.4f}",
+            (20, 40),
+            cv2.FONT_HERSHEY_SIMPLEX,
+            0.7,
+            (255, 255, 255),
+            2
+        ) 
+        cv2.putText(
+            frame,
+            f"Head Tilt: {normalized_head_tilt:.4f}",
+            (20, 75),
+            cv2.FONT_HERSHEY_SIMPLEX,
+            0.7,
+            (255, 255, 255),
+            2
+        )
+        cv2.putText(
+                frame,
+                f"Torso Alignment: {normalized_torso_difference:.4f}",
+                (20, 110),
+                cv2.FONT_HERSHEY_SIMPLEX,
+                0.7,
+                (255, 255, 255),
+                2
+            )
 
         for x, y in important_landmarks:
             pixel_x = int(x * width)
