@@ -127,6 +127,7 @@ while True:
             left_hip,
             right_hip
         ]
+        
 
         for x, y in important_landmarks:
             pixel_x = int(x * width)
