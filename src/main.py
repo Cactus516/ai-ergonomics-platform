@@ -116,14 +116,14 @@ while True:
         2
     ) 
         cv2.putText(
-    frame,
-    f"Head Tilt: {normalized_head_tilt:.4f}",
-    (20, 75),
-    cv2.FONT_HERSHEY_SIMPLEX,
-    0.7,
-    (255, 255, 255),
-    2
-)
+        frame,
+        f"Head Tilt: {normalized_head_tilt:.4f}",
+        (20, 75),
+        cv2.FONT_HERSHEY_SIMPLEX,
+        0.7,
+        (255, 255, 255),
+        2
+    )
         left_hip = smoothed[LEFT_HIP]
         right_hip = smoothed[RIGHT_HIP]
 
