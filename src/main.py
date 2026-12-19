@@ -126,6 +126,7 @@ while True:
     )
         left_hip = smoothed[LEFT_HIP]
         right_hip = smoothed[RIGHT_HIP]
+        
 
         important_landmarks = [
             left_shoulder,
