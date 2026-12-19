@@ -124,6 +124,7 @@ while True:
         (255, 255, 255),
         2
     )
+    
         left_hip = smoothed[LEFT_HIP]
         right_hip = smoothed[RIGHT_HIP]
 
