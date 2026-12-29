@@ -118,10 +118,10 @@ while True:
             normalized_shoulder_difference = None
 
         shoulder_text = (
-    f"Shoulder Difference: {normalized_shoulder_difference:.4f}"
-    if normalized_shoulder_difference is not None
-    else "Shoulder: Not visible"
-)
+            f"Shoulder Difference: {normalized_shoulder_difference:.4f}"
+            if normalized_shoulder_difference is not None
+            else "Shoulder: Not visible"
+        )
         
         head_tilt = abs(left_ear[1] - right_ear[1])
 
@@ -154,7 +154,7 @@ while True:
 
         cv2.putText(
             frame,
-            f"Shoulder Difference: {normalized_shoulder_difference:.4f}",
+            shoulder_text,
             (20, 40),
             cv2.FONT_HERSHEY_SIMPLEX,
             0.7,
