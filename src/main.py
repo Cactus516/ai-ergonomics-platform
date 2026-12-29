@@ -95,6 +95,7 @@ while True:
             pose[LEFT_SHOULDER].visibility > 0.5
             and pose[RIGHT_SHOULDER].visibility > 0.5
         )
+        print("Shoulders visible:", shoulders_visible)
 
         print(
                 "Visibility:",
