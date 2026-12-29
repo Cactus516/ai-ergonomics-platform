@@ -92,12 +92,12 @@ while True:
         right_shoulder = smoothed[RIGHT_SHOULDER]
 
         print(
-    "Visibility:",
-    "Left Shoulder:", pose[LEFT_SHOULDER].visibility,
-    "Right Shoulder:", pose[RIGHT_SHOULDER].visibility,
-    "Left Hip:", pose[LEFT_HIP].visibility,
-    "Right Hip:", pose[RIGHT_HIP].visibility
-)
+                "Visibility:",
+                "Left Shoulder:", pose[LEFT_SHOULDER].visibility,
+                "Right Shoulder:", pose[RIGHT_SHOULDER].visibility,
+                "Left Hip:", pose[LEFT_HIP].visibility,
+                "Right Hip:", pose[RIGHT_HIP].visibility
+            )
 
         shoulder_difference = abs(left_shoulder[1] - right_shoulder[1])
 
