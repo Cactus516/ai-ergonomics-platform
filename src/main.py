@@ -116,6 +116,13 @@ while True:
                 normalized_shoulder_difference = 0
         else:
             normalized_shoulder_difference = None
+
+        shoulder_text = (
+    f"Shoulder Difference: {normalized_shoulder_difference:.4f}"
+    if normalized_shoulder_difference is not None
+    else "Shoulder: Not visible"
+)
+        
         head_tilt = abs(left_ear[1] - right_ear[1])
 
         if shoulder_width > 0.001:
