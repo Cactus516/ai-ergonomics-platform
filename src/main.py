@@ -92,9 +92,9 @@ while True:
         right_shoulder = smoothed[RIGHT_SHOULDER]
 
         ears_visible = (
-    pose[LEFT_EAR].visibility > 0.5
-    and pose[RIGHT_EAR].visibility > 0.5
-)
+            pose[LEFT_EAR].visibility > 0.5
+            and pose[RIGHT_EAR].visibility > 0.5
+        )
 
         shoulders_visible = (
             pose[LEFT_SHOULDER].visibility > 0.5
