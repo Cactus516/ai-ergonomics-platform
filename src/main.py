@@ -105,14 +105,17 @@ while True:
                 "Right Hip:", pose[RIGHT_HIP].visibility
             )
 
-        shoulder_difference = abs(left_shoulder[1] - right_shoulder[1])
+        if shoulders_visible:
+            shoulder_difference = abs(left_shoulder[1] - right_shoulder[1])
 
-        shoulder_width = abs(left_shoulder[0] - right_shoulder[0])
+            shoulder_width = abs(left_shoulder[0] - right_shoulder[0])
 
-        if shoulder_width > 0.001:
-            normalized_shoulder_difference = shoulder_difference / shoulder_width
+            if shoulder_width > 0.001:
+                normalized_shoulder_difference = shoulder_difference / shoulder_width
+            else:
+                normalized_shoulder_difference = 0
         else:
-            normalized_shoulder_difference = 0
+            normalized_shoulder_difference = None
         head_tilt = abs(left_ear[1] - right_ear[1])
 
         if shoulder_width > 0.001:
