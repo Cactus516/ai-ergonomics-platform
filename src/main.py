@@ -128,12 +128,15 @@ while True:
             else "Shoulder: Not visible"
         )
         
-        head_tilt = abs(left_ear[1] - right_ear[1])
+        if ears_visible:
+            head_tilt = abs(left_ear[1] - right_ear[1])
 
-        if shoulder_width > 0.001:
-            normalized_head_tilt = head_tilt / shoulder_width
+            if shoulder_width > 0.001:
+                normalized_head_tilt = head_tilt / shoulder_width
+            else:
+                normalized_head_tilt = 0
         else:
-            normalized_head_tilt = 0
+            normalized_head_tilt = None
             
         
         left_hip = smoothed[LEFT_HIP]
