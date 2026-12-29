@@ -92,9 +92,9 @@ while True:
         right_shoulder = smoothed[RIGHT_SHOULDER]
 
         shoulders_visible = (
-        pose[LEFT_SHOULDER].visibility > 0.5
-        and pose[RIGHT_SHOULDER].visibility > 0.5
-    )
+            pose[LEFT_SHOULDER].visibility > 0.5
+            and pose[RIGHT_SHOULDER].visibility > 0.5
+        )
 
         print(
                 "Visibility:",
