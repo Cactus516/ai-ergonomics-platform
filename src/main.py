@@ -139,10 +139,10 @@ while True:
             normalized_head_tilt = None
 
         head_text = (
-    f"Head Tilt: {normalized_head_tilt:.4f}"
-    if normalized_head_tilt is not None
-    else "Head Tilt: Not visible"
-)
+            f"Head Tilt: {normalized_head_tilt:.4f}"
+            if normalized_head_tilt is not None
+            else "Head Tilt: Not visible"
+        )
             
         
         left_hip = smoothed[LEFT_HIP]
@@ -177,7 +177,7 @@ while True:
         ) 
         cv2.putText(
             frame,
-            f"Head Tilt: {normalized_head_tilt:.4f}",
+            head_text,
             (20, 75),
             cv2.FONT_HERSHEY_SIMPLEX,
             0.7,
