@@ -91,6 +91,8 @@ while True:
         left_shoulder = smoothed[LEFT_SHOULDER]
         right_shoulder = smoothed[RIGHT_SHOULDER]
 
+        print("Left shoulder visibility:", pose[LEFT_SHOULDER].visibility)
+
         shoulder_difference = abs(left_shoulder[1] - right_shoulder[1])
 
         shoulder_width = abs(left_shoulder[0] - right_shoulder[0])
