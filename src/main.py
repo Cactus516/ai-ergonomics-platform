@@ -137,6 +137,12 @@ while True:
                 normalized_head_tilt = 0
         else:
             normalized_head_tilt = None
+
+        head_text = (
+    f"Head Tilt: {normalized_head_tilt:.4f}"
+    if normalized_head_tilt is not None
+    else "Head Tilt: Not visible"
+)
             
         
         left_hip = smoothed[LEFT_HIP]
