@@ -326,7 +326,7 @@ while True:
             frame, 
             torso_history, 
             "Torso Alignment", 
-            (20, 430)
+            (20, 480)
         )
 
         frame_count += 1
