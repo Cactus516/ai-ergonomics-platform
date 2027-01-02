@@ -75,7 +75,6 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
         0.4, 
         (255,255,255),
         1
-
     )
     
     for i in range (1,4):
