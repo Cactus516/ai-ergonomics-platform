@@ -94,7 +94,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
             value = max(0,min(value,1))
 
             point_x = x + int(
-                i * graph_width / 99
+                i * graph_width / (len(history) - 1)
             )
 
             point_y = y + graph_height - int(
@@ -300,7 +300,7 @@ while True:
             pixel_y = int(y * height)
 
             cv2.circle(frame, (pixel_x, pixel_y), 5, (0, 255, 0), -1)
-        if frame_count % 3 == 0:
+        if frame_count > 30 and frame_count % 3 == 0:
 
             shoulder_history.append(normalized_shoulder_difference)
 
