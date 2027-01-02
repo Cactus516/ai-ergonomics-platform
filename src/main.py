@@ -80,6 +80,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
         frame, 
         "0.00", 
         (x + graph_width + 8 , y + graph_height - 5),
+        cv2.FONT_HERSHEY_SIMPLEX,
     )
     for i in range (1,4):
 
