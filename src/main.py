@@ -320,7 +320,7 @@ while True:
             frame, 
             head_history, 
             "Head Tilt", 
-            (20, 570), 
+            (20, 490), 
             graph_height = 140
         )
 
@@ -328,7 +328,7 @@ while True:
             frame, 
             torso_history, 
             "Torso Alignment", 
-            (20, 800), 
+            (20, 720), 
             graph_height = 140
         )
 
