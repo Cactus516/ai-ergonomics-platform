@@ -101,7 +101,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
                 value * (graph_height - 30)
             )
 
-            points.append
+            points.append((point_x, point_y))
 print("AI Ergonomics Platform starting...")
 
 cap = cv2.VideoCapture(1)
