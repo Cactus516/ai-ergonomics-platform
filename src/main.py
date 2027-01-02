@@ -301,7 +301,12 @@ while True:
             (20, 150)
         )
 
-        
+        draw_graph(
+            frame, 
+            head_history, 
+            "Head Tilt", 
+            (20, 280)
+        )
 
     cv2.imshow("AI Ergonomics - Webcam", frame)
 
