@@ -300,7 +300,7 @@ while True:
             pixel_y = int(y * height)
 
             cv2.circle(frame, (pixel_x, pixel_y), 5, (0, 255, 0), -1)
-        if frame_count > 30 and frame_count % 3 == 0:
+        if frame_count > 30 and frame_count % 5 == 0:
 
             shoulder_history.append(normalized_shoulder_difference)
 
