@@ -51,6 +51,8 @@ def smooth_landmarks(current_landmarks, previous_landmarks, alpha=0.2):
 def draw_graph(frame, history, title, position, graph_width = 350, graph_height = 120):
     x, y = position
 
+    
+
 print("AI Ergonomics Platform starting...")
 
 cap = cv2.VideoCapture(1)
