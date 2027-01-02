@@ -91,7 +91,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
                 points.append(None)
                 continue
 
-            scaled_value = max(0,min(value,1))
+            scaled_value = max(0,min(valu))
 
             point_x = x + int(
                 i * graph_width / max(1, len(history) - 1)
