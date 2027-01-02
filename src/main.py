@@ -138,7 +138,7 @@ shoulder_history = deque(maxlen=100)
 head_history = deque(maxlen=100)
 torso_history = deque(maxlen=100)
 
-frame
+frame_count = 0
 
 while True:
     ret, frame = cap.read()
