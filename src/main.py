@@ -57,6 +57,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
         (x + graph_width, y + graph_height), 
         (35,35,35), -1
         )
+    
     cv2.putText(
         frame, 
         title, 
@@ -66,9 +67,11 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
         (255,255,255), 
         1
         )
+    
     for i in range (1,4):
 
         grid_y = y + int(i * graph_height / 4)
+
         cv2.line(
             frame, 
             (x + grid_y), 
@@ -76,6 +79,8 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
             (80,80,80), 
             1
         )
+
+        
 
 print("AI Ergonomics Platform starting...")
 
