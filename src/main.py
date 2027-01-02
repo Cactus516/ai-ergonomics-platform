@@ -289,6 +289,7 @@ while True:
             cv2.circle(frame, (pixel_x, pixel_y), 5, (0, 255, 0), -1)
 
         shoulder_history.append(normalized_shoulder_difference)
+        
         head_history.append(normalized_head_tilt)
         torso_history.append(normalized_torso_difference)
 
