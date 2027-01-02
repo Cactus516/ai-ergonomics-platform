@@ -319,7 +319,7 @@ while True:
             frame, 
             head_history, 
             "Head Tilt", 
-            (20, 520)
+            (20, 620)
         )
 
         draw_graph(
