@@ -294,7 +294,7 @@ while True:
 
         torso_history.append(normalized_torso_difference)
 
-        draw_graph
+        draw_graph()
 
     cv2.imshow("AI Ergonomics - Webcam", frame)
 
