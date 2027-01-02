@@ -69,6 +69,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
         grid_y = y + int(i * graph_height / 4)
         cv2.line(
             frame, 
+            (x + grid_y), 
             
         )
 
