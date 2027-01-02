@@ -307,6 +307,7 @@ while True:
             "Head Tilt", 
             (20, 290)
         )
+        
 
     cv2.imshow("AI Ergonomics - Webcam", frame)
 
