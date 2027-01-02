@@ -70,7 +70,8 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
     cv2.putText(
         frame, 
         f"Max: {max_value:.2f}", 
-        (x + graph_width + 8 , y+ 35)
+        (x + graph_width + 8 , y+ 35), 
+        cv2.FONT_HERSHEY_SIMPLEX
 
     )
     
