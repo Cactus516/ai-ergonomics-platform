@@ -58,7 +58,9 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
                   )
     cv2.putText(frame, 
                 title, 
-                (x+10, y+20))
+                (x+10, y+20), 
+                cv2.FONT_HERSHEY_SIMPLEX, 
+                0.5, )
 
 print("AI Ergonomics Platform starting...")
 
