@@ -202,7 +202,8 @@ while True:
         )
 
         hips_visible = (
-            pose
+            pose[LEFT_HIP].visibility > 0.5
+            and pose[RIGHT_HIP].visibility > 0.5
         )
 
         print(
