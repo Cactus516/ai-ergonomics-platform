@@ -111,7 +111,10 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
                     int( points[i - 1][1])
                 )
 
-                current
+                current_point = (
+                    int(points[i][0]), 
+                    int(points[i][0])
+                )
 
 print("AI Ergonomics Platform starting...")
 
