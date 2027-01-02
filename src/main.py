@@ -94,7 +94,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
             value = max(0,min(value,1))
 
             point_x = x + int(
-                
+                i * graph_width / 99
             )
 print("AI Ergonomics Platform starting...")
 
