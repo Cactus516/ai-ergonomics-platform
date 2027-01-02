@@ -201,6 +201,8 @@ while True:
             and pose[RIGHT_SHOULDER].visibility > 0.5
         )
 
+        hips
+
         print(
                 "Visibility:",
                 "Left Shoulder:", pose[LEFT_SHOULDER].visibility,
