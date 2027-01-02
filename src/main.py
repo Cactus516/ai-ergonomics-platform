@@ -48,6 +48,8 @@ def smooth_landmarks(current_landmarks, previous_landmarks, alpha=0.2):
 
     return smoothed_landmarks
 
+def draw_graph(frame, history, title, position, graph_width = 350, graph_height = 120):
+    x, y = posti
 
 print("AI Ergonomics Platform starting...")
 
