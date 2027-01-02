@@ -257,7 +257,7 @@ while True:
             ) / 2
 
             hip_center_x = (
-                
+                left
             )
         
         left_hip = smoothed[LEFT_HIP]
