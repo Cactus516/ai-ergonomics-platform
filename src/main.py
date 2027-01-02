@@ -313,6 +313,7 @@ while True:
             shoulder_history, 
             "Shoulder Alignment", 
             (20, 240), 
+            max_value = 0.25
         )
 
         draw_graph(
