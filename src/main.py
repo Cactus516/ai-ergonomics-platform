@@ -48,7 +48,7 @@ def smooth_landmarks(current_landmarks, previous_landmarks, alpha=0.2):
 
     return smoothed_landmarks
 
-def draw_graph(frame, history, title, position, graph_width = 350, graph_height = 140):
+def draw_graph(frame, history, title, position, graph_width = 350, graph_height = 140, ):
     x, y = position
 
     cv2.rectangle(
