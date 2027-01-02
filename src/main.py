@@ -312,7 +312,7 @@ while True:
             frame, 
             shoulder_history, 
             "Shoulder Alignment", 
-            (20, 150)
+            (20, 250)
         )
 
         draw_graph(
