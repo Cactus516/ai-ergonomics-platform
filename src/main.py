@@ -64,6 +64,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
                 (255,255,255), 
                 1
                 )
+    
 
 print("AI Ergonomics Platform starting...")
 
