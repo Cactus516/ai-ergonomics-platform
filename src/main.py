@@ -249,6 +249,7 @@ while True:
             if normalized_head_tilt is not None
             else "Head Tilt: Not visible"
         )
+        
 
         if torso_visible:
 
