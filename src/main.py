@@ -300,6 +300,7 @@ while True:
             "Shoulder Alignment", 
             (20, 150)
         )
+        
 
     cv2.imshow("AI Ergonomics - Webcam", frame)
 
