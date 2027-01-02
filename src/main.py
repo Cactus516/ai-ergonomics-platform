@@ -271,7 +271,7 @@ while True:
         else:
             normalized_torso_difference = None
     else:
-        norm
+        normalized_torso_difference = None
         
         left_hip = smoothed[LEFT_HIP]
         right_hip = smoothed[RIGHT_HIP]
