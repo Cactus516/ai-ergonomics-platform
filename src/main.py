@@ -319,14 +319,14 @@ while True:
             frame, 
             head_history, 
             "Head Tilt", 
-            (20, 320)
+            (20, 520)
         )
 
         draw_graph(
             frame, 
             torso_history, 
             "Torso Alignment", 
-            (20, 480)
+            (20, 680)
         )
 
         frame_count += 1
