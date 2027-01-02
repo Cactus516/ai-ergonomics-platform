@@ -51,7 +51,8 @@ def smooth_landmarks(current_landmarks, previous_landmarks, alpha=0.2):
 def draw_graph(frame, history, title, position, graph_width = 350, graph_height = 120):
     x, y = position
 
-    cv2.rectangle(frame, 
+    cv2.rectangle(
+        frame, 
                   (x,y), 
                   (x + graph_width, y + graph_height), 
                   (35,35,35), -1
@@ -59,12 +60,12 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
     cv2.putText(
         frame, 
         title, 
-                (x+10, y+20), 
-                cv2.FONT_HERSHEY_SIMPLEX, 
-                0.5, 
-                (255,255,255), 
-                1
-                )
+        (x+10, y+20), 
+        cv2.FONT_HERSHEY_SIMPLEX, 
+        0.5, 
+        (255,255,255), 
+        1
+        )
     for i in range (1,4):
 
         grid_y = y + int(i * graph_height / 4)
