@@ -66,7 +66,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
                 )
     for i in range (1,4):
 
-        grid
+        grid_y = y + int()
 
 print("AI Ergonomics Platform starting...")
 
