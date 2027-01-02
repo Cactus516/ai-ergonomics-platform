@@ -56,7 +56,8 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
                   (x + graph_width, y + graph_height), 
                   (35,35,35), -1
                   )
-    cv2.putText(frame, 
+    cv2.putText(
+        frame, 
                 title, 
                 (x+10, y+20), 
                 cv2.FONT_HERSHEY_SIMPLEX, 
