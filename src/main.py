@@ -72,7 +72,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
         f"Max: {max_value:.2f}", 
         (x + graph_width + 8 , y+ 35), 
         cv2.FONT_HERSHEY_SIMPLEX, 
-        0.4, 
+        1, 
         (255,255,255),
         1
     )
@@ -81,7 +81,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
         "0.00", 
         (x + graph_width + 8 , y + graph_height - 5),
         cv2.FONT_HERSHEY_SIMPLEX,
-        0.4,
+        1,
         (255,255,255), 
         1
     )
