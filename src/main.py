@@ -52,7 +52,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
     x, y = position
 
     cv2.rectangle(
-        frame, 
+                frame, 
                   (x,y), 
                   (x + graph_width, y + graph_height), 
                   (35,35,35), -1
