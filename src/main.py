@@ -67,7 +67,9 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
     for i in range (1,4):
 
         grid_y = y + int(i * graph_height / 4)
-        cv2.line()
+        cv2.line(
+            
+        )
 
 print("AI Ergonomics Platform starting...")
 
