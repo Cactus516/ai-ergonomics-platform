@@ -307,7 +307,13 @@ while True:
             "Head Tilt", 
             (20, 290)
         )
-        
+
+        draw_graph(
+            frame, 
+            torso_history, 
+            "Torso Alignment", 
+            (20, 430)
+        )
 
     cv2.imshow("AI Ergonomics - Webcam", frame)
 
