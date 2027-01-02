@@ -328,7 +328,7 @@ while True:
             frame, 
             torso_history, 
             "Torso Alignment", 
-            (20, 600), 
+            (20, 720), 
             graph_height = 140
         )
 
