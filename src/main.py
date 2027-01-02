@@ -329,6 +329,7 @@ while True:
             torso_history, 
             "Torso Alignment", 
             (20, 720), 
+            max_value = 0.05
         )
 
         frame_count += 1
