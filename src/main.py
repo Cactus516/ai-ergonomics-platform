@@ -190,6 +190,8 @@ while True:
         right_ear = smoothed[RIGHT_EAR]
         left_shoulder = smoothed[LEFT_SHOULDER]
         right_shoulder = smoothed[RIGHT_SHOULDER]
+        left_hip = smoothed[LEFT_HIP]
+        right_hip = smoothed[RIGHT_HIP]
 
         ears_visible = (
             pose[LEFT_EAR].visibility > 0.5
