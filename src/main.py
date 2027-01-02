@@ -48,6 +48,7 @@ def smooth_landmarks(current_landmarks, previous_landmarks, alpha=0.2):
 
     return smoothed_landmarks
 
+
 print("AI Ergonomics Platform starting...")
 
 cap = cv2.VideoCapture(1)
@@ -60,7 +61,7 @@ previous_landmarks = None
 
 shoulder_history = deque(maxlen=100)
 head_history = deque(maxlen=100)
-shoulder_history = deque(maxlen=100)
+torso_history = deque(maxlen=100)
 
 while True:
     ret, frame = cap.read()
