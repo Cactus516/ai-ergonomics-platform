@@ -134,9 +134,9 @@ if not cap.isOpened():
 
 previous_landmarks = None
 
-shoulder_history = deque(maxlen=120)
-head_history = deque(maxlen=100)
-torso_history = deque(maxlen=100)
+shoulder_history = deque(maxlen=150)
+head_history = deque(maxlen=150)
+torso_history = deque(maxlen=150)
 
 frame_count = 0
 
