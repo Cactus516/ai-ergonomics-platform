@@ -320,7 +320,7 @@ while True:
             frame, 
             head_history, 
             "Head Tilt", 
-            (20, 370), 
+            (20, 490), 
             graph_height = 140
         )
 
