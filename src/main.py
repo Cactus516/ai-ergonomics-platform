@@ -74,7 +74,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
 
         cv2.line(
             frame, 
-            (x, rid_y), 
+            (x, grid_y), 
             (x + graph_width, grid_y), 
             (80,80,80), 
             1
