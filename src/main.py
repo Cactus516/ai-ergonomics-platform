@@ -327,6 +327,8 @@ while True:
             "Torso Alignment", 
             (20, 430)
         )
+        
+        frame_count += 1
 
     cv2.imshow("AI Ergonomics - Webcam", frame)
 
