@@ -321,6 +321,7 @@ while True:
             head_history, 
             "Head Tilt", 
             (20, 490), 
+            max_value = 0.20
         )
 
         draw_graph(
