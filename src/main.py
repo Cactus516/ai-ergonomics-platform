@@ -91,7 +91,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
                 points.append(None)
                 continue
 
-            value = max()
+            value = max(0,min(value,1))
 print("AI Ergonomics Platform starting...")
 
 cap = cv2.VideoCapture(1)
