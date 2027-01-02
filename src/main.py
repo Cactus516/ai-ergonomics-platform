@@ -106,13 +106,10 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
         for i in range(1, len(points)):
 
             if points[i - 1] is not None and points[i] is not None:
-                cv2.line(
-                    frame, 
-                    points[i - 1], 
-                    points[i], 
-                    (0,255,0), 
-                    2
+                previous_point = (
+                    int
                 )
+
 print("AI Ergonomics Platform starting...")
 
 cap = cv2.VideoCapture(1)
