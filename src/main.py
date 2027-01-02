@@ -83,6 +83,9 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
         if len(history) < 2:
             return
         
+        points = []
+
+
 
 print("AI Ergonomics Platform starting...")
 
