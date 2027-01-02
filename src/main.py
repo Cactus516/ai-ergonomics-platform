@@ -253,8 +253,8 @@ while True:
         if torso_visible:
 
             shoulder_center_x = (
-                
-            )
+                left_shoulder[0] + right_shoulder[0]
+            ) / 2
         
         left_hip = smoothed[LEFT_HIP]
         right_hip = smoothed[RIGHT_HIP]
