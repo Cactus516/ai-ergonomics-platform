@@ -90,6 +90,8 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
             if value is None:
                 points.append(None)
                 continue
+
+            value = max()
 print("AI Ergonomics Platform starting...")
 
 cap = cv2.VideoCapture(1)
