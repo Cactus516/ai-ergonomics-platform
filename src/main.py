@@ -58,6 +58,8 @@ if not cap.isOpened():
 
 previous_landmarks = None
 
+shoulder
+
 while True:
     ret, frame = cap.read()
     if not ret:
