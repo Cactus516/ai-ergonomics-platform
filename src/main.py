@@ -108,7 +108,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
             if points[i - 1] is not None and points[i] is not None:
                 previous_point = (
                     int( points[i - 1][0]), 
-                    
+                    int( points[i - 1][1])
                 )
 
 print("AI Ergonomics Platform starting...")
