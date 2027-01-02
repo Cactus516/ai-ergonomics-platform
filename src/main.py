@@ -98,7 +98,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
             )
 
             point_y = y + graph_height - int(
-                value * (graph_height - 30)
+                scaled_value * (graph_height - 30)
             )
 
             points.append((point_x, point_y))
