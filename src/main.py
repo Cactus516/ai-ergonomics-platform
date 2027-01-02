@@ -67,7 +67,11 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
         (255,255,255), 
         1
         )
-    cv2.putText()
+    cv2.putText(
+        frame, 
+        
+
+    )
     
     for i in range (1,4):
 
