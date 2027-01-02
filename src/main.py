@@ -312,7 +312,7 @@ while True:
             frame, 
             shoulder_history, 
             "Shoulder Alignment", 
-            (20, 1240), 
+            (20, 240), 
             graph_height = 140
         )
 
