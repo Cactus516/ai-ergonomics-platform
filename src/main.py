@@ -288,6 +288,8 @@ while True:
 
             cv2.circle(frame, (pixel_x, pixel_y), 5, (0, 255, 0), -1)
 
+        
+
 
 
     cv2.imshow("AI Ergonomics - Webcam", frame)
