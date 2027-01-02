@@ -249,7 +249,10 @@ while True:
             if normalized_head_tilt is not None
             else "Head Tilt: Not visible"
         )
-        
+
+        if torso_visible:
+
+            shoulder_center_x
         
         left_hip = smoothed[LEFT_HIP]
         right_hip = smoothed[RIGHT_HIP]
