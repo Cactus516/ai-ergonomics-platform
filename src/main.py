@@ -313,7 +313,6 @@ while True:
             shoulder_history, 
             "Shoulder Alignment", 
             (20, 240), 
-            graph_height = 140
         )
 
         draw_graph(
@@ -321,7 +320,6 @@ while True:
             head_history, 
             "Head Tilt", 
             (20, 490), 
-            graph_height = 140
         )
 
         draw_graph(
@@ -329,7 +327,6 @@ while True:
             torso_history, 
             "Torso Alignment", 
             (20, 720), 
-            graph_height = 140
         )
 
         frame_count += 1
