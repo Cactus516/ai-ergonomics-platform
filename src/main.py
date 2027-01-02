@@ -297,7 +297,7 @@ while True:
         draw_graph(
             frame, 
             shoulder_history, 
-            "Shoulder Difference", 
+            "Shoulder Alignment", 
             (20, 150)
         )
 
