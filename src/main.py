@@ -265,7 +265,7 @@ while True:
                 )
 
         if shoulder_width > 0.001:
-            normalized_torso_difference = torso_difference / shoulder_width
+            normalized_torso_difference = (torso_difference / shoulder_width)
         
         left_hip = smoothed[LEFT_HIP]
         right_hip = smoothed[RIGHT_HIP]
