@@ -264,6 +264,7 @@ while True:
                 shoulder_center_x - hip_center_x
                 )
         
+        
         left_hip = smoothed[LEFT_HIP]
         right_hip = smoothed[RIGHT_HIP]
 
