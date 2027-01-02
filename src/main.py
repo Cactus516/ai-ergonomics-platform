@@ -113,7 +113,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
 
                 current_point = (
                     int(points[i][0]), 
-                    int(points[i][0])
+                    int(points[i][1])
                 )
 
                 cv2.line(
