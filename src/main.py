@@ -117,7 +117,8 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
                 )
 
                 cv2.line(
-                    
+                    frame, 
+                    previous_point,
                 )
 
 print("AI Ergonomics Platform starting...")
