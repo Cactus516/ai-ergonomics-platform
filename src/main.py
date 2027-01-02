@@ -80,7 +80,8 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
             1
         )
 
-        
+        if len(history) < 2:
+            return
 
 print("AI Ergonomics Platform starting...")
 
