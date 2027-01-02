@@ -81,7 +81,7 @@ def draw_graph(frame, history, title, position, graph_width = 350, graph_height 
         "0.00", 
         (x + graph_width + 8 , y + graph_height - 5),
         cv2.FONT_HERSHEY_SIMPLEX,
-        1,
+        0.6,
         (255,255,255), 
         1
     )
@@ -200,7 +200,6 @@ while True:
             pose[LEFT_SHOULDER].visibility > 0.5
             and pose[RIGHT_SHOULDER].visibility > 0.5
         )
-        print("Shoulders visible:", shoulders_visible)
 
         print(
                 "Visibility:",
