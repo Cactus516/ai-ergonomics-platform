@@ -270,10 +270,6 @@ while True:
             normalized_torso_difference = (
                 torso_difference / shoulder_width
                 )
-        else:
-            normalized_torso_difference = None
-    else:
-        normalized_torso_difference = None
         
         left_hip = smoothed[LEFT_HIP]
         right_hip = smoothed[RIGHT_HIP]
